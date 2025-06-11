@@ -1,0 +1,58 @@
+ *{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+ }
+ body, html {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .background-image {
+      background-image: url('https://res.cloudinary.com/dbnxtlmrh/image/upload/v1749583945/Home-Intro2_xzznvh.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.5);
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+    }
+    navbar {
+  background: transparent !important;
+  z-index: 10;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  /* color: #fff !important; */
+  text-shadow: 0 1px 4px rgba(0,0,0,0.7);
+}
+
+.navbar .nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+.navbar .nav-link:hover {
+  color: #ffd700 !important;
+}
+
+.main-content {
+ width: 100%;
+background-color: rgb(7, 7, 7);
+ box-sizing: border-box;
+}
